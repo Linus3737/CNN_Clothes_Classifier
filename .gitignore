@@ -1,0 +1,16 @@
+# Datensatz-Rohdaten / große Dateien
+*.zip
+*.rar
+data_all/
+
+# Modelle
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Tools
+wandb/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
